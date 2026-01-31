@@ -1,73 +1,64 @@
-# Welcome to your Lovable project
+# 🌆 Urban Harmony
 
-## Project info
+## Smart City Planning & Visualization Platform  
+HackNexus 2.0 – Team Project
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 🌟 Overview
 
-There are several ways of editing your application.
+**Urban Harmony** is an interactive web-based smart city visualization project built to promote **sustainable, well-planned urban development**.
 
-**Use Lovable**
+The project focuses on helping users **visualize city layouts**, understand how different city components work together, and explore smarter planning ideas through an intuitive and engaging interface.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+This project was developed as part of **HackNexus 2.0** under the **Smart Cities & Infrastructure Optimization** track.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🎯 Project Goals
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Promote sustainable and organized city planning  
+- Visualize urban infrastructure in an interactive way  
+- Encourage better understanding of smart city concepts  
+- Create a strong foundation for future AI-driven city insights  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## ✨ Features
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- Interactive city visualization
+- Modular city components (buildings, roads, green spaces, water bodies)
+- Clean and responsive user interface
+- Control panels to explore different layouts
+- Designed for future AI and backend integration
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 🛠️ Tech Stack
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+### Frontend
+- React  
+- TypeScript  
+- Vite  
+- Tailwind CSS  
+- shadcn/ui  
+- Three.js  
 
-**Edit a file directly in GitHub**
+### Backend
+- Not implemented (frontend-focused prototype)
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### Database
+- Not implemented
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📁 Project Structure
 
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+src/
+├── components/ # UI and city components
+├── pages/ # Application pages
+├── hooks/ # Custom hooks
+├── utils/ # Helper logic
+├── types/ # Type definitions
+├── App.tsx
+└── main.tsx
