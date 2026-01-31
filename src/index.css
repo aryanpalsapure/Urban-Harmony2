@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* Smart City Planning Design System
+   Inspired by urban planning software, GIS tools, and futuristic city dashboards
+*/
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 220 25% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 10%;
+
+    --primary: 200 100% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 92%;
+    --secondary-foreground: 220 25% 20%;
+
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 160 70% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 200 100% 40%;
+
+    --radius: 0.75rem;
+
+    /* Smart City Zones */
+    --zone-residential: 210 70% 55%;
+    --zone-commercial: 35 85% 55%;
+    --zone-industrial: 270 40% 50%;
+    --zone-green: 140 60% 45%;
+    --zone-water: 195 85% 50%;
+    --zone-road: 220 10% 35%;
+    --zone-transit: 330 70% 55%;
+
+    /* Gradient tokens */
+    --gradient-sky: linear-gradient(180deg, hsl(200 80% 70%) 0%, hsl(200 60% 85%) 100%);
+    --gradient-ground: linear-gradient(180deg, hsl(140 30% 45%) 0%, hsl(140 25% 55%) 100%);
+    --gradient-glass: linear-gradient(135deg, hsla(0 0% 100% / 0.1) 0%, hsla(0 0% 100% / 0.05) 100%);
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsla(220 25% 10% / 0.1);
+    --shadow-elevated: 0 12px 40px -8px hsla(220 25% 10% / 0.15);
+    --shadow-glow: 0 0 30px hsla(200 100% 50% / 0.3);
+
+    --sidebar-background: 220 20% 97%;
+    --sidebar-foreground: 220 25% 20%;
+    --sidebar-primary: 200 100% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 92%;
+    --sidebar-accent-foreground: 220 25% 20%;
+    --sidebar-border: 220 15% 88%;
+    --sidebar-ring: 200 100% 40%;
+  }
+
+  .dark {
+    --background: 222 30% 8%;
+    --foreground: 210 20% 95%;
+
+    --card: 222 25% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 222 25% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 200 100% 50%;
+    --primary-foreground: 222 30% 8%;
+
+    --secondary: 222 20% 18%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 222 20% 18%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 160 70% 50%;
+    --accent-foreground: 222 30% 8%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 20% 20%;
+    --input: 222 20% 20%;
+    --ring: 200 100% 50%;
+
+    /* Dark mode zones - more vibrant */
+    --zone-residential: 210 80% 60%;
+    --zone-commercial: 35 90% 60%;
+    --zone-industrial: 270 50% 55%;
+    --zone-green: 140 70% 50%;
+    --zone-water: 195 90% 55%;
+    --zone-road: 220 15% 40%;
+    --zone-transit: 330 80% 60%;
+
+    --gradient-sky: linear-gradient(180deg, hsl(220 40% 15%) 0%, hsl(220 50% 8%) 100%);
+    --shadow-glow: 0 0 40px hsla(200 100% 60% / 0.4);
+
+    --sidebar-background: 222 25% 10%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 200 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 20% 18%;
+    --sidebar-accent-foreground: 210 20% 90%;
+    --sidebar-border: 222 20% 20%;
+    --sidebar-ring: 200 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50 shadow-[var(--shadow-soft)];
+  }
+
+  .glow-primary {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .zone-residential { background-color: hsl(var(--zone-residential)); }
+  .zone-commercial { background-color: hsl(var(--zone-commercial)); }
+  .zone-industrial { background-color: hsl(var(--zone-industrial)); }
+  .zone-green { background-color: hsl(var(--zone-green)); }
+  .zone-water { background-color: hsl(var(--zone-water)); }
+  .zone-road { background-color: hsl(var(--zone-road)); }
+  .zone-transit { background-color: hsl(var(--zone-transit)); }
+
+  .text-zone-residential { color: hsl(var(--zone-residential)); }
+  .text-zone-commercial { color: hsl(var(--zone-commercial)); }
+  .text-zone-industrial { color: hsl(var(--zone-industrial)); }
+  .text-zone-green { color: hsl(var(--zone-green)); }
+  .text-zone-water { color: hsl(var(--zone-water)); }
+}
